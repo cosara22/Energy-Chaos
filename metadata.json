@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Energy Chaos Visualizer",
+  "description": "A WebGL visualization of unstable energy containment using React Three Fiber. Features procedural vertex displacement and SF-style UI.",
+  "requestFramePermissions": []
+}
